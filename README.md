@@ -1,75 +1,109 @@
-# React + TypeScript + Vite
+# Yellow.ai Conversation Inbox
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Conversation Inbox application built using React, TypeScript, and Vite. The application allows users to view conversations, search, filter, and manage conversation status.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- View list of conversations
+- Search conversations by customer name, subject, or message
+- Filter conversations by Priority
+- Filter conversations by Status
+- View conversation details
+- Assign conversations
+- Resolve conversations
+- Responsive user interface
+- Interactive conversation cards with status and priority badges
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Project Structure
 
 ```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+src/
+│
+├── api/
+├── components/
+│   ├── ConversationCard.tsx
+│   ├── ConversationDetails.tsx
+│   ├── ConversationList.tsx
+│   ├── EmptyState.tsx
+│   ├── ErrorState.tsx
+│   ├── FilterBar.tsx
+│   ├── Header.tsx
+│   ├── Loading.tsx
+│   └── SearchBar.tsx
+│
+├── data/
+│   └── conversations.ts
+│
+├── hooks/
+├── pages/
+├── styles/
+├── types/
+│   └── conversation.ts
+│
+├── utils/
+│
+├── App.tsx
+└── main.tsx
 ```
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+Navigate to the project folder
+
+```bash
+cd conversation-inbox
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the application
+
+```bash
+npm run dev
+```
+
+Build the application
+
+```bash
+npm run build
+```
+
+## Demo
+
+The application includes mock conversation data and demonstrates:
+
+- Search functionality
+- Priority filtering
+- Status filtering
+- Conversation selection
+- Assign and Resolve actions
+- Responsive layout
+
+## Future Improvements
+
+- Backend API integration
+- Authentication
+- Real-time updates
+- Pagination
+- Dark mode
+
+## Author
+
+**Akshata Mugali**
